@@ -1,0 +1,18 @@
+[project]
+name = "zcode-ctl"
+version = "0.1.0"
+description = "Control ZCode desktop app via Chrome DevTools Protocol"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["websockets>=12.0"]
+
+[project.scripts]
+zcode-ctl = "zcode_ctl:main"
+
+[tool.setuptools]
+py-modules = ["zcode_ctl"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
