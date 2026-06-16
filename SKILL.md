@@ -1,16 +1,11 @@
+---
+name: zcode-cdp-ctl
+description: Control ZCode desktop (GLM-5.2) via CDP. Triggers on "zcode", "ZCode", "GLM-5.2", "智谱", "zcode-ctl", "用 ZCode", "delegate to ZCode", "ZCode 写代码". Use when Claude/OpenAI quota is low, when 1M context is needed, when user asks to use ZCode or GLM-5.2, or for multi-model cross-verification.
+---
+
 # zcode-cdp-ctl — 通过 CDP 控制 ZCode 桌面应用
 
 将任务委派给 ZCode（智谱 GLM-5.2），通过 Chrome DevTools Protocol 实现命令行控制。
-
-## 触发条件
-
-以下场景应考虑使用本 skill：
-
-- Claude / OpenAI 额度不足，需要 fallback 到国产模型
-- 任务需要超长上下文（GLM-5.2 支持 1M tokens）
-- 用户明确要求使用 ZCode 或 GLM-5.2
-- 需要多模型交叉验证时，作为异构模型补充
-- 关键词：`zcode`、`ZCode`、`GLM-5.2`、`智谱`、`zcode-ctl`
 
 ## 前置条件
 
